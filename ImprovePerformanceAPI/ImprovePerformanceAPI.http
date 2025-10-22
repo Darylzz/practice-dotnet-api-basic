@@ -1,0 +1,6 @@
+@ImprovePerformanceAPI_HostAddress = http://localhost:5037
+
+GET {{ImprovePerformanceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
